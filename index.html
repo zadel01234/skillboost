@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skillboost - Learn to Code Today</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <div class="logo-icon">&lt;/&gt;</div>
+                <span>Skillboost</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#courses">Courses</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#testimonials">Reviews</a></li>
+                <li><a href="#cta" class="btn btn-primary">Get Started</a></li>
+            </ul>
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="menu-overlay" id="menuOverlay"></div>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <ul class="mobile-nav-links">
+            <li><a href="#courses" class="mobile-link">Courses</a></li>
+            <li><a href="#features" class="mobile-link">Features</a></li>
+            <li><a href="#testimonials" class="mobile-link">Reviews</a></li>
+            <li><a href="#cta" class="btn btn-primary mobile-cta mobile-link">Get Started</a></li>
+        </ul>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span>🎓</span>
+                    <span>Join 50,000+ Students Worldwide</span>
+                </div>
+                <h1>Learn to <span class="gradient-text">Code</span> and Build Your Future</h1>
+                <p>Master programming skills with hands-on projects, expert instructors, and a supportive community. Start your tech career today.</p>
+                <div class="hero-buttons">
+                    <a href="#courses" class="btn btn-primary btn-large">Explore Courses</a>
+                    <a href="#features" class="btn btn-secondary btn-large">Learn More</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">50K+</span>
+                        <span class="stat-label">Active Students</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">200+</span>
+                        <span class="stat-label">Courses</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">98%</span>
+                        <span class="stat-label">Success Rate</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="code-window">
+                    <div class="code-header">
+                        <span class="code-dot dot-red"></span>
+                        <span class="code-dot dot-yellow"></span>
+                        <span class="code-dot dot-green"></span>
+                        <span class="code-title">app.js</span>
+                    </div>
+                    <div class="code-content">
+<span class="code-line"><span class="code-keyword">function</span> <span class="code-function">startCoding</span>() {</span>
+<span class="code-line">  <span class="code-keyword">const</span> skills = [<span class="code-string">'HTML'</span>, <span class="code-string">'CSS'</span>, <span class="code-string">'JS'</span>];</span>
+<span class="code-line">  <span class="code-keyword">let</span> career = <span class="code-string">'developer'</span>;</span>
+<span class="code-line">  </span>
+<span class="code-line">  <span class="code-keyword">return</span> <span class="code-string">`Transform into ${career}`</span>;</span>
+<span class="code-line">}</span>
+                    </div>
+                </div>
+                <div class="floating-badge badge-1">
+                    <span class="badge-icon">💻</span>
+                    <span>Live Coding</span>
+                </div>
+                <div class="floating-badge badge-2">
+                    <span class="badge-icon">💡</span>
+                    <span>Real Projects</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features reveal">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">Why Choose Us</div>
+                <h2 class="section-title">Everything You Need to Succeed</h2>
+                <p class="section-subtitle">Comprehensive learning experience designed to take you from beginner to professional developer</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🎯</div>
+                    <h3>Project-Based Learning</h3>
+                    <p>Build real-world projects from day one. Create a portfolio that showcases your skills to employers and clients.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">👨‍🏫</div>
+                    <h3>Expert Instructors</h3>
+                    <p>Learn from industry professionals with years of experience at top tech companies like Google, Meta, and Amazon.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Self-Paced Learning</h3>
+                    <p>Study at your own pace with lifetime access to all course materials, videos, and resources.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🤝</div>
+                    <h3>Community Support</h3>
+                    <p>Join a vibrant community of learners. Get help from mentors and peers whenever you need it.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📜</div>
+                    <h3>Certificates</h3>
+                    <p>Earn industry-recognized certificates upon completion to boost your resume and LinkedIn profile.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💼</div>
+                    <h3>Career Services</h3>
+                    <p>Get resume reviews, mock interviews, and job placement assistance to land your dream tech role.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section id="courses" class="courses reveal">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">Popular Courses</div>
+                <h2 class="section-title">Start Your Learning Journey</h2>
+                <p class="section-subtitle">Choose from our most popular courses designed for all skill levels</p>
+            </div>
+            <div class="courses-grid">
+                <div class="course-card">
+                    <div class="course-image">
+                        💻
+                        <div class="course-badge">Bestseller</div>
+                    </div>
+                    <div class="course-content">
+                        <div class="course-meta">
+                            <span>⏱️ 40 hours</span>
+                            <span>📚 120 lessons</span>
+                            <span>⭐ 4.9</span>
+                        </div>
+                        <h3>Full Stack Web Development</h3>
+                        <p>Master HTML, CSS, JavaScript, React, Node.js, and MongoDB. Build and deploy real-world applications.</p>
+                        <div class="course-footer">
+                            <div class="course-price">$79<span>/course</span></div>
+                            <a href="#" class="btn btn-primary">Enroll Now</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="course-card">
+                    <div class="course-image" style="background: linear-gradient(135deg, #ec4899, #8b5cf6);">
+                        📱
+                        <div class="course-badge">New</div>
+                    </div>
+                    <div class="course-content">
+                        <div class="course-meta">
+                            <span>⏱️ 35 hours</span>
+                            <span>📚 100 lessons</span>
+                            <span>⭐ 4.8</span>
+                        </div>
+                        <h3>Mobile App Development</h3>
+                        <p>Build iOS and Android apps with React Native. Learn app deployment and monetization strategies.</p>
+                        <div class="course-footer">
+                            <div class="course-price">$89<span>/course</span></div>
+                            <a href="#" class="btn btn-primary">Enroll Now</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="course-card">
+                    <div class="course-image" style="background: linear-gradient(135deg, #10b981, #14b8a6);">
+                        🤖
+                        <div class="course-badge">Hot</div>
+                    </div>
+                    <div class="course-content">
+                        <div class="course-meta">
+                            <span>⏱️ 50 hours</span>
+                            <span>📚 150 lessons</span>
+                            <span>⭐ 4.9</span>
+                        </div>
+                        <h3>Python & AI/ML</h3>
+                        <p>Learn Python programming, data science, machine learning, and artificial intelligence fundamentals.</p>
+                        <div class="course-footer">
+                            <div class="course-price">$99<span>/course</span></div>
+                            <a href="#" class="btn btn-primary">Enroll Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials reveal">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">Success Stories</div>
+                <h2 class="section-title">What Our Students Say</h2>
+                <p class="section-subtitle">Real stories from people who transformed their careers</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">★★★★★</div>
+                    <p class="testimonial-text">"Skillboost transformed my career! I went from zero coding knowledge to landing a job as a frontend developer in just 6 months. The project-based approach really works."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">SJ</div>
+                        <div class="author-info">
+                            <h4>Zadel</h4>
+                            <p>Frontend Developer at TechCorp</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">★★★★★</div>
+                    <p class="testimonial-text">"The instructors are amazing! They explain complex concepts in simple terms. The community support helped me stay motivated throughout my learning journey."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">MP</div>
+                        <div class="author-info">
+                            <h4>Zadel</h4>
+                            <p>Full Stack Developer at StartupXYZ</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">★★★★★</div>
+                    <p class="testimonial-text">"Best investment I ever made! The career services helped me polish my resume and prepare for interviews. I got 3 job offers within a month of finishing the course."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">EL</div>
+                        <div class="author-info">
+                            <h4>Zadel</h4>
+                            <p>Software Engineer at CloudTech</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="cta" class="cta-section">
+        <div class="cta-content">
+            <h2>Ready to Start Your Coding Journey?</h2>
+            <p>Join thousands of students who have successfully transformed their careers. Get instant access to all courses, projects, and career support.</p>
+            <div class="cta-buttons">
+                <a href="#courses" class="btn btn-white btn-large">Start Learning Today</a>
+                <a href="#features" class="btn btn-outline btn-large">View All Courses</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-about">
+                <h3>Skillboost </h3>
+                <p>Empowering the next generation of developers with world-class education and hands-on learning experiences.</p>
+                <div class="social-links">
+                    <a href="#" class="social-link" aria-label="Twitter">𝕏</a>
+                    <a href="#" class="social-link" aria-label="LinkedIn">in</a>
+                    <a href="#" class="social-link" aria-label="GitHub"><img src="github.png" alt="" style="width: 100%;"></a>
+                    <a href="#" class="social-link" aria-label="YouTube">▶</a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>Courses</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Web Development</a></li>
+                    <li><a href="#">Mobile Apps</a></li>
+                    <li><a href="#">Data Science</a></li>
+                    <li><a href="#">AI & ML</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Company</h4>
+                <ul class="footer-links">
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Support</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Help Center</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Refund Policy</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Zadel. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
